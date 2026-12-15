@@ -5,21 +5,21 @@
 <line x1="70" y1="250" x2="780" y2="250" stroke="#444" stroke-width="1"/>
 <line x1="70" y1="250" x2="780" y2="250" stroke="#333" stroke-width="1" stroke-dasharray="4"/>
 <text x="65" y="250" fill="#888" text-anchor="end" dominant-baseline="middle">1ms</text>
-<line x1="70" y1="158" x2="780" y2="158" stroke="#333" stroke-width="1" stroke-dasharray="4"/>
-<text x="65" y="158" fill="#888" text-anchor="end" dominant-baseline="middle">10ms</text>
-<line x1="70" y1="66" x2="780" y2="66" stroke="#333" stroke-width="1" stroke-dasharray="4"/>
-<text x="65" y="66" fill="#888" text-anchor="end" dominant-baseline="middle">100ms</text>
-<text x="70" y="270" fill="#888" text-anchor="middle">02:34</text>
-<text x="212" y="270" fill="#888" text-anchor="middle">02:46</text>
-<text x="354" y="270" fill="#888" text-anchor="middle">02:58</text>
-<text x="496" y="270" fill="#888" text-anchor="middle">03:10</text>
-<text x="638" y="270" fill="#888" text-anchor="middle">03:22</text>
-<text x="780" y="270" fill="#888" text-anchor="middle">03:34</text>
-<circle cx="779.7" cy="52.5" r="3" fill="#4ecdc4"/>
-<circle cx="779.7" cy="40.0" r="3" fill="#ff6b6b"/>
+<line x1="70" y1="151" x2="780" y2="151" stroke="#333" stroke-width="1" stroke-dasharray="4"/>
+<text x="65" y="151" fill="#888" text-anchor="end" dominant-baseline="middle">10ms</text>
+<line x1="70" y1="52" x2="780" y2="52" stroke="#333" stroke-width="1" stroke-dasharray="4"/>
+<text x="65" y="52" fill="#888" text-anchor="end" dominant-baseline="middle">100ms</text>
+<text x="70" y="270" fill="#888" text-anchor="middle">06:18</text>
+<text x="212" y="270" fill="#888" text-anchor="middle">06:30</text>
+<text x="354" y="270" fill="#888" text-anchor="middle">06:42</text>
+<text x="496" y="270" fill="#888" text-anchor="middle">06:54</text>
+<text x="638" y="270" fill="#888" text-anchor="middle">07:06</text>
+<text x="780" y="270" fill="#888" text-anchor="middle">07:18</text>
+<circle cx="779.7" cy="40.0" r="3" fill="#4ecdc4"/>
+<circle cx="779.7" cy="44.1" r="3" fill="#ff6b6b"/>
 <circle cx="660" cy="50" r="4" fill="#4ecdc4"/><text x="670" y="50" fill="#e0e0e0" dominant-baseline="middle">Hub API</text>
 <circle cx="660" cy="68" r="4" fill="#ff6b6b"/><text x="670" y="68" fill="#e0e0e0" dominant-baseline="middle">Registry</text>
 <line x1="656" y1="82" x2="664" y2="82" stroke="#e0e0e0" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.7"/><text x="670" y="86" fill="#e0e0e0" dominant-baseline="middle">Timeout</text>
-<text x="70" y="288" fill="#4ecdc4" font-size="11">min: 139ms  max: 139ms  avg: 139ms  timeouts: 0</text>
-<text x="70" y="304" fill="#ff6b6b" font-size="11">min: 190ms  max: 190ms  avg: 190ms  timeouts: 0</text>
+<text x="70" y="288" fill="#4ecdc4" font-size="11">min: 132ms  max: 132ms  avg: 132ms  timeouts: 0</text>
+<text x="70" y="304" fill="#ff6b6b" font-size="11">min: 120ms  max: 120ms  avg: 120ms  timeouts: 0</text>
 </svg>
