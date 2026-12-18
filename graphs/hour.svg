@@ -11,41 +11,41 @@
 <text x="65" y="136" fill="#888" text-anchor="end" dominant-baseline="middle">100ms</text>
 <line x1="70" y1="78" x2="780" y2="78" stroke="#333" stroke-width="1" stroke-dasharray="4"/>
 <text x="65" y="78" fill="#888" text-anchor="end" dominant-baseline="middle">1s</text>
-<text x="70" y="270" fill="#888" text-anchor="middle">09:50</text>
-<text x="212" y="270" fill="#888" text-anchor="middle">10:02</text>
-<text x="354" y="270" fill="#888" text-anchor="middle">10:14</text>
-<text x="496" y="270" fill="#888" text-anchor="middle">10:26</text>
-<text x="638" y="270" fill="#888" text-anchor="middle">10:38</text>
-<text x="780" y="270" fill="#888" text-anchor="middle">10:50</text>
-<polyline points="125.6,127.2 186.2,40.0 242.8,117.4 301.6,134.4 360.9,126.9 427.2,128.9 481.6,138.5 541.0,120.8 600.9,128.5 663.1,128.5 719.5,135.1 779.6,145.2" fill="none" stroke="#4ecdc4" stroke-width="2" opacity="1"/>
-<circle cx="125.6" cy="127.2" r="3" fill="#4ecdc4"/>
-<circle cx="186.2" cy="40.0" r="3" fill="#4ecdc4"/>
-<circle cx="242.8" cy="117.4" r="3" fill="#4ecdc4"/>
-<circle cx="301.6" cy="134.4" r="3" fill="#4ecdc4"/>
-<circle cx="360.9" cy="126.9" r="3" fill="#4ecdc4"/>
-<circle cx="427.2" cy="128.9" r="3" fill="#4ecdc4"/>
-<circle cx="481.6" cy="138.5" r="3" fill="#4ecdc4"/>
-<circle cx="541.0" cy="120.8" r="3" fill="#4ecdc4"/>
-<circle cx="600.9" cy="128.5" r="3" fill="#4ecdc4"/>
-<circle cx="663.1" cy="128.5" r="3" fill="#4ecdc4"/>
-<circle cx="719.5" cy="135.1" r="3" fill="#4ecdc4"/>
-<circle cx="779.6" cy="145.2" r="3" fill="#4ecdc4"/>
-<polyline points="125.6,106.8 186.2,47.5 242.8,110.5 301.6,133.7 360.9,117.0 427.2,106.3 481.6,131.7 541.0,110.0 600.9,118.4 663.1,103.6 719.5,123.6 779.6,130.4" fill="none" stroke="#ff6b6b" stroke-width="2" opacity="1"/>
-<circle cx="125.6" cy="106.8" r="3" fill="#ff6b6b"/>
-<circle cx="186.2" cy="47.5" r="3" fill="#ff6b6b"/>
-<circle cx="242.8" cy="110.5" r="3" fill="#ff6b6b"/>
-<circle cx="301.6" cy="133.7" r="3" fill="#ff6b6b"/>
-<circle cx="360.9" cy="117.0" r="3" fill="#ff6b6b"/>
-<circle cx="427.2" cy="106.3" r="3" fill="#ff6b6b"/>
-<circle cx="481.6" cy="131.7" r="3" fill="#ff6b6b"/>
-<circle cx="541.0" cy="110.0" r="3" fill="#ff6b6b"/>
-<circle cx="600.9" cy="118.4" r="3" fill="#ff6b6b"/>
-<circle cx="663.1" cy="103.6" r="3" fill="#ff6b6b"/>
-<circle cx="719.5" cy="123.6" r="3" fill="#ff6b6b"/>
-<circle cx="779.6" cy="130.4" r="3" fill="#ff6b6b"/>
+<text x="70" y="270" fill="#888" text-anchor="middle">09:55</text>
+<text x="212" y="270" fill="#888" text-anchor="middle">10:07</text>
+<text x="354" y="270" fill="#888" text-anchor="middle">10:19</text>
+<text x="496" y="270" fill="#888" text-anchor="middle">10:31</text>
+<text x="638" y="270" fill="#888" text-anchor="middle">10:43</text>
+<text x="780" y="270" fill="#888" text-anchor="middle">10:55</text>
+<polyline points="127.0,40.0 183.6,117.4 242.4,134.4 301.7,126.9 368.0,128.9 422.4,138.5 481.8,120.8 541.7,128.5 603.9,128.5 660.3,135.1 720.4,145.2 779.6,135.3" fill="none" stroke="#4ecdc4" stroke-width="2" opacity="1"/>
+<circle cx="127.0" cy="40.0" r="3" fill="#4ecdc4"/>
+<circle cx="183.6" cy="117.4" r="3" fill="#4ecdc4"/>
+<circle cx="242.4" cy="134.4" r="3" fill="#4ecdc4"/>
+<circle cx="301.7" cy="126.9" r="3" fill="#4ecdc4"/>
+<circle cx="368.0" cy="128.9" r="3" fill="#4ecdc4"/>
+<circle cx="422.4" cy="138.5" r="3" fill="#4ecdc4"/>
+<circle cx="481.8" cy="120.8" r="3" fill="#4ecdc4"/>
+<circle cx="541.7" cy="128.5" r="3" fill="#4ecdc4"/>
+<circle cx="603.9" cy="128.5" r="3" fill="#4ecdc4"/>
+<circle cx="660.3" cy="135.1" r="3" fill="#4ecdc4"/>
+<circle cx="720.4" cy="145.2" r="3" fill="#4ecdc4"/>
+<circle cx="779.6" cy="135.3" r="3" fill="#4ecdc4"/>
+<polyline points="127.0,47.5 183.6,110.5 242.4,133.7 301.7,117.0 368.0,106.3 422.4,131.7 481.8,110.0 541.7,118.4 603.9,103.6 660.3,123.6 720.4,130.4 779.6,132.8" fill="none" stroke="#ff6b6b" stroke-width="2" opacity="1"/>
+<circle cx="127.0" cy="47.5" r="3" fill="#ff6b6b"/>
+<circle cx="183.6" cy="110.5" r="3" fill="#ff6b6b"/>
+<circle cx="242.4" cy="133.7" r="3" fill="#ff6b6b"/>
+<circle cx="301.7" cy="117.0" r="3" fill="#ff6b6b"/>
+<circle cx="368.0" cy="106.3" r="3" fill="#ff6b6b"/>
+<circle cx="422.4" cy="131.7" r="3" fill="#ff6b6b"/>
+<circle cx="481.8" cy="110.0" r="3" fill="#ff6b6b"/>
+<circle cx="541.7" cy="118.4" r="3" fill="#ff6b6b"/>
+<circle cx="603.9" cy="103.6" r="3" fill="#ff6b6b"/>
+<circle cx="660.3" cy="123.6" r="3" fill="#ff6b6b"/>
+<circle cx="720.4" cy="130.4" r="3" fill="#ff6b6b"/>
+<circle cx="779.6" cy="132.8" r="3" fill="#ff6b6b"/>
 <circle cx="660" cy="50" r="4" fill="#4ecdc4"/><text x="670" y="50" fill="#e0e0e0" dominant-baseline="middle">Hub API</text>
 <circle cx="660" cy="68" r="4" fill="#ff6b6b"/><text x="670" y="68" fill="#e0e0e0" dominant-baseline="middle">Registry</text>
 <line x1="656" y1="82" x2="664" y2="82" stroke="#e0e0e0" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.7"/><text x="670" y="86" fill="#e0e0e0" dominant-baseline="middle">Timeout</text>
-<text x="70" y="288" fill="#4ecdc4" font-size="11">min: 68ms  max: 4687ms  avg: 509ms  timeouts: 0</text>
-<text x="70" y="304" fill="#ff6b6b" font-size="11">min: 108ms  max: 3462ms  avg: 495ms  timeouts: 0</text>
+<text x="70" y="288" fill="#4ecdc4" font-size="11">min: 68ms  max: 4687ms  avg: 506ms  timeouts: 0</text>
+<text x="70" y="304" fill="#ff6b6b" font-size="11">min: 108ms  max: 3462ms  avg: 478ms  timeouts: 0</text>
 </svg>
